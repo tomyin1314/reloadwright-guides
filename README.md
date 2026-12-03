@@ -49,6 +49,7 @@ Most auto-refresh extensions either ask for broad permissions to read every webs
 | **Distill Web Monitor** | Complex XPath/CSS rules & optional remote cloud checks | Local extension + paid cloud | Paid tiers / webhook (often needs payload bridge) | Limited free / `~$15+/mo` plans |
 | **Visualping** | Managed cloud visual snapshots while laptop is off | Visualping cloud servers | Email/app/SMS/webhook on paid plans | `~5` free/day / recurring plans |
 | **Auto Refresh Plus** | Classic tab timer + keyword monitor | Local refresh + portal monitor | Desktop / email / webhook depending on tier | Free + paid add-ons |
+| **Tampermonkey (DIY Userscript)** | Custom JavaScript DOM polling (`setInterval` + `GM_xmlhttpRequest`) | In-page script (stops when tab is discarded by Sleeping Tabs) | Hand-coded `GM_xmlhttpRequest` JSON per webhook | Free (requires coding & selector maintenance) |
 
 ---
 
