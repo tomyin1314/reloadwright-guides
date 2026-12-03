@@ -1,0 +1,12 @@
+{
+  "source": "Reloadwright",
+  "event": "numeric_threshold_hit",
+  "title": "Product Page - Example Store",
+  "url": "https://store.example.com/item/123",
+  "condition": "number_less_than",
+  "threshold": 500,
+  "previousValue": "549",
+  "currentValue": "479",
+  "summary": "Reloadwright: Picked number 479 is < 500 on Product Page - Example Store",
+  "timestamp": "2026-12-03T04:00:00.000Z"
+}
