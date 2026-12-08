@@ -55,6 +55,7 @@ Most auto-refresh extensions either ask for broad permissions to read every webs
 
 ## Guides & Documentation Included in This Repo
 
+- **[2026 Comparison: Reloadwright vs Distill Web Monitor vs Auto Refresh Plus vs Visualping](./docs/comparison-page-monitors.md)** — Privacy, Edge Sleeping Tabs resilience, logged-in pages, and 8-channel phone push comparison
 - **[Direct Phone Push & Webhook Templates (8 Channels)](./docs/webhook-templates.md)** — Feishu, DingTalk, WeCom, ServerChan (`sctapi.ftqq.com`), Bark (`api.day.app`), ntfy, Telegram, and [`examples/custom-webhook-payload.json`](./examples/custom-webhook-payload.json)
 - **[Numeric Threshold Monitoring (`<` / `>`) Without Cloud Tracking](./docs/numeric-threshold-monitoring.md)** — Watching prices, inventory counts, and client-rendered counters locally
 - **[Fixing Edge Sleeping Tabs & Chrome Memory Saver Interruptions (EN + 中文)](./docs/edge-sleeping-tabs.md)** — `edge://settings/system`, `edge://discards/`, and dual-layer extension resilience
