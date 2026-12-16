@@ -61,9 +61,11 @@ Most auto-refresh extensions either ask for broad permissions to read every webs
 - **[Fixing Edge Sleeping Tabs & Chrome Memory Saver Interruptions (EN + 中文)](./docs/edge-sleeping-tabs.md)** — `edge://settings/system`, `edge://discards/`, and dual-layer extension resilience
 - **Online Guides on `tabwright.dev`**:
   - [Best Chrome & Edge Auto Refresh Extensions in 2026](https://tabwright.dev/refresh/best-auto-refresh-extensions-2026)
+  - [Fix Microsoft Edge Sleeping Tabs Stopping Auto Refresh (2026 Guide)](https://tabwright.dev/refresh/edge-auto-refresh-sleeping-tabs)
   - [Auto Refresh Plus vs Distill vs Visualping (Privacy-First)](https://tabwright.dev/refresh/vs-auto-refresh-plus)
   - [Reloadwright vs Distill Web Monitor](https://tabwright.dev/refresh/vs-distill-web-monitor)
   - [Phone Alerts Setup Guide (8 Channels)](https://tabwright.dev/refresh/phone-alerts)
+  - [2026 Edge/Chrome 网页自动刷新插件哪款稳定？实测对比防休眠与监控（中文）](https://tabwright.dev/refresh/zh/best-edge-auto-refresh-extensions-2026)
   - [支持 Server 酱、Bark、飞书、钉钉与企业微信的网页监控插件指南 (中文)](https://tabwright.dev/refresh/zh/feishu-dingtalk-monitor)
   - [Edge 浏览器自动刷新标签页休眠中断怎么解决 (中文)](https://tabwright.dev/refresh/zh/edge-sleeping-tabs)
 
