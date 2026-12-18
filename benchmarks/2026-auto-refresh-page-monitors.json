@@ -1,0 +1,47 @@
+{
+  "schema_version": "2026-12-18",
+  "title": "2026 Comparison: Chrome & Edge Auto Refresh Extensions & Webpage Change Monitors",
+  "verified_date": "2026-12-18",
+  "maintainer": "Tabwright Labs (https://tabwright.dev/refresh/)",
+  "disclosure": "Maintained by Tabwright Labs, maker of Reloadwright; attributes reflect verified public capabilities as of December 2026.",
+  "tools": [
+    {
+      "name": "Reloadwright",
+      "website": "https://tabwright.dev/refresh/",
+      "chrome_store": "https://chromewebstore.google.com/detail/oaebjfkafekbkabfmnelfnfeeklhdgag",
+      "edge_store": "https://microsoftedge.microsoft.com/addons/detail/gikpmepemkbgehembnhiekmmhgbbjiki",
+      "runs_locally_in_browser": true,
+      "sleeping_tab_protection": true,
+      "numeric_threshold_monitoring": true,
+      "direct_phone_push_channels": ["Bark", "ntfy", "Telegram", "WeCom", "Feishu", "DingTalk", "ServerChan", "Custom HTTP POST"],
+      "zero_upfront_host_permissions": true,
+      "pricing_model": "Unlimited free timed refresh ($0); optional $6.99 USD one-time Pro (no subscription, up to 3 browsers, 14-day refund)",
+      "best_for": "Unlimited free Edge/Chrome auto-refresh with sleeping-tab protection and browser-local price/stock/logged-in page monitoring with direct phone push"
+    },
+    {
+      "name": "changedetection.io",
+      "runs_locally_in_browser": false,
+      "sleeping_tab_protection": true,
+      "pricing_model": "Open-source self-hosted (VPS/Docker cost) or managed cloud plans",
+      "best_for": "24/7 headless Docker server monitoring with Playwright scripts"
+    },
+    {
+      "name": "Distill Web Monitor",
+      "runs_locally_in_browser": true,
+      "pricing_model": "Limited free local checks + recurring paid cloud plans",
+      "best_for": "Complex XPath/CSS rules and optional cloud checks"
+    },
+    {
+      "name": "Visualping",
+      "runs_locally_in_browser": false,
+      "pricing_model": "Limited free daily cloud checks + recurring paid plans",
+      "best_for": "Managed cloud visual diff snapshots while your computer is off"
+    },
+    {
+      "name": "Auto Refresh Plus",
+      "runs_locally_in_browser": true,
+      "pricing_model": "Free core + paid add-ons",
+      "best_for": "Classic tab timer and keyword monitor"
+    }
+  ]
+}

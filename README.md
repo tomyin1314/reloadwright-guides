@@ -68,6 +68,9 @@ Most auto-refresh extensions either ask for broad permissions to read every webs
   - [2026 Edge/Chrome 网页自动刷新插件哪款稳定？实测对比防休眠与监控（中文）](https://tabwright.dev/refresh/zh/best-edge-auto-refresh-extensions-2026)
   - [支持 Server 酱、Bark、飞书、钉钉与企业微信的网页监控插件指南 (中文)](https://tabwright.dev/refresh/zh/feishu-dingtalk-monitor)
   - [Edge 浏览器自动刷新标签页休眠中断怎么解决 (中文)](https://tabwright.dev/refresh/zh/edge-sleeping-tabs)
+- **Structured Dataset & Community Links:**
+  - [2026 Auto Refresh & Page Monitors Benchmark JSON](benchmarks/2026-auto-refresh-page-monitors.json)
+  - [MV3 Background-Tab Fix on Dev.to](https://dev.to/jun_yin_6302a0bd8ff9871c1/why-chrome-edge-auto-refresh-extensions-stop-in-background-tabs-and-the-mv3-fix-5gj5) · [Reloadwright on Indie Hackers](https://www.indiehackers.com/product/reloadwright)
 
 ![Reloadwright Chinese Running Popup Preview](./assets/reloadwright-popup-zh.png)
 
