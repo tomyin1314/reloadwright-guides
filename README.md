@@ -3,6 +3,7 @@
 > **Stop pressing F5.** Unlimited free timed auto-refresh with Edge/Chrome sleeping-tab protection, visual area/number picking, numeric threshold (`<` / `>`) monitoring, and direct browser-to-phone push alerts — with **no account, no analytics, and no cloud tracking**.
 
 - **Official Website (EN / 中文)**: https://tabwright.dev/refresh/ · [中文介绍](https://tabwright.dev/refresh/zh/)
+- **25-Second Demo Video (YouTube)**: https://www.youtube.com/watch?v=GFqqv8EbPxc
 - **Chrome Web Store**: [Reloadwright - Auto Refresh & Page Monitor](https://chromewebstore.google.com/detail/oaebjfkafekbkabfmnelfnfeeklhdgag)
 - **Microsoft Edge Add-ons**: [Reloadwright – Auto Refresh & Page Monitor](https://microsoftedge.microsoft.com/addons/detail/gikpmepemkbgehembnhiekmmhgbbjiki)
 
@@ -70,6 +71,7 @@ Most auto-refresh extensions either ask for broad permissions to read every webs
   - [Edge 浏览器自动刷新标签页休眠中断怎么解决 (中文)](https://tabwright.dev/refresh/zh/edge-sleeping-tabs)
 - **Structured Dataset & Community Links:**
   - [2026 Auto Refresh & Page Monitors Benchmark JSON](benchmarks/2026-auto-refresh-page-monitors.json)
+  - [25-Second Demo Video on YouTube](https://www.youtube.com/watch?v=GFqqv8EbPxc) · [Reloadwright Guides on LibHunt](https://www.libhunt.com/r/reloadwright-guides)
   - [MV3 Background-Tab Fix on Dev.to](https://dev.to/jun_yin_6302a0bd8ff9871c1/why-chrome-edge-auto-refresh-extensions-stop-in-background-tabs-and-the-mv3-fix-5gj5) · [Reloadwright on Indie Hackers](https://www.indiehackers.com/product/reloadwright)
 
 ![Reloadwright Chinese Running Popup Preview](./assets/reloadwright-popup-zh.png)
